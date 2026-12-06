@@ -1,0 +1,289 @@
+/* CSS dasar untuk website Wemba Store */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #292929;
+    background-color: #d83939;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background-color: #243b32;
+    color: white;
+    padding: 16px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    padding: 7px 0;
+}
+
+nav a:hover,
+nav a.active {
+    color: #f2c078;
+}
+
+.hero {
+    background-color: #edf1eb;
+    padding: 48px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.hero-content div {
+    flex: 1;
+}
+
+.hero h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 8px 0 15px;
+}
+
+.hero img {
+    width: 280px;
+    max-width: 42%;
+}
+
+.label {
+    color: #9a642a;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #243b32;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    padding: 11px 18px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.button:hover {
+    background-color: #3d5b4d;
+}
+
+.section {
+    padding-top: 42px;
+    padding-bottom: 42px;
+}
+
+.section h2,
+.page-heading h2 {
+    margin-top: 0;
+    font-size: 29px;
+}
+
+.features {
+    display: flex;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.feature {
+    flex: 1;
+    background-color: #f7f7f4;
+    padding: 18px;
+    border-radius: 7px;
+}
+
+.feature h3 {
+    margin-top: 0;
+    color: #243b32;
+}
+
+.section-soft {
+    background-color: #f7f7f4;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #e4e4e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.05);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: #f0f0eb;
+    padding: 12px;
+}
+
+.product-card h3 {
+    margin: 14px 15px 5px;
+    font-size: 18px;
+}
+
+.product-card p {
+    margin: 5px 15px 16px;
+}
+
+.product-info {
+    padding-bottom: 8px;
+}
+
+.price {
+    color: #9a642a;
+    font-weight: bold;
+}
+
+.center {
+    text-align: center;
+    margin-top: 28px;
+}
+
+.page-heading {
+    margin-bottom: 20px;
+}
+
+.note {
+    font-size: 13px;
+    color: #666666;
+    margin-top: 22px;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.contact-info,
+.form-box {
+    background-color: #f7f7f4;
+    padding: 22px;
+    border-radius: 8px;
+}
+
+.contact-info h3,
+.form-box h3 {
+    margin-top: 0;
+}
+
+.contact-info a {
+    color: #243b32;
+}
+
+form label,
+.form-label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.radio-label {
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.radio-label input {
+    margin-right: 6px;
+}
+
+footer {
+    background-color: #243b32;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Tampilan untuk layar HP */
+@media (max-width: 700px) {
+    .header-content,
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav a {
+        margin-left: 0;
+        margin-right: 14px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero img {
+        width: 220px;
+        max-width: 100%;
+        align-self: center;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
